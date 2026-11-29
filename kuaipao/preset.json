@@ -1,0 +1,18 @@
+{
+  "id": "kuaipao",
+  "name": "快跑AI",
+  "baseUrl": "https://kuaipao.ai/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 0.4,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点公告 /api/notice 原文写「汇率参考：¥0.4 ≈ $1」，与 /api/status 的 price = 0.4、custom_currency_exchange_rate = 0.4 以及分组说明里的「× 0.4 充值」三处一致，判定 0.4 元 = 1 美元额度。充值入口在 /console/topup，档位未逐档核（要登录），所以只记汇率不记赠送。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，报文里的倍率价是美元额度；报价 = 官方价 × 分组倍率（0.2–15.3）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

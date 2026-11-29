@@ -1,0 +1,18 @@
+{
+  "id": "xkrelay",
+  "name": "深空API",
+  "baseUrl": "https://xkrelay.com/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 1,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点 /api/status：quota_display_type = CUSTOM、custom_currency_symbol = ¥、price = 1、usd_exchange_rate = 1、custom_currency_exchange_rate = 1，判定 ¥1 = 1 美元额度。公告与收银台档位要登录，档位表留空。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，1 元 = 1 美元额度；报价 = 官方价 × 分组倍率（0.08–1.5）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

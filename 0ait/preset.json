@@ -1,0 +1,18 @@
+{
+  "id": "0ait",
+  "name": "0AIT 中转站",
+  "baseUrl": "https://0ait.com/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 7.3,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点 /api/status 与 pqh.ai 完全同值：price = 7.3、usd_exchange_rate = 7.3、quota_display_type = USD、quota_per_unit = 500000，判定 1 美元额度 = ¥7.3。公告为空，收银台档位要登录，档位表留空。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，1 美元额度 = ¥7.3；报价 = 官方价 × 分组倍率（0.15 起，25 档）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

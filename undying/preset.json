@@ -1,0 +1,18 @@
+{
+  "id": "undying",
+  "name": "Undy API",
+  "baseUrl": "https://undyapi.com/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 7.3,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": false,
+  "rechargeRateNote": "站点 /api/status：price = 1、usd_exchange_rate = 7.3、custom_currency_exchange_rate = 1、quota_display_type = USD、quota_per_unit = 500000，另有 stripe_unit_price = 8。price 与 usd_exchange_rate 不同值，按 usd_exchange_rate 记 1 美元额度 = ¥7.3，标未核（与 4zapi、corecode 同一类冲突，缺收银台这一证）。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，1 美元额度 ≈ ¥7.3；报价 = 官方价 × 分组倍率（0.37–11）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

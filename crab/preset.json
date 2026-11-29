@@ -1,0 +1,18 @@
+{
+  "id": "crab",
+  "name": "Crab-AI",
+  "baseUrl": "https://crab-ai.net/model-plaza",
+  "rechargeRmb": 1,
+  "rechargeCurrency": "CNY",
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点标价 1 元 = 1 美元额度，单笔最低 10 元；未核验第三方收银台实付与赠送档位。",
+  "priceCurrency": "USD",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "广场按美元 / 百万 token 标价，实付 = 标价 × 分组倍率；codex-pro 组 0.12、bugteam 组 1。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "allrouter",
+  "name": "AllRouter",
+  "baseUrl": "https://allrouter.cc/console/topup",
+  "rechargeRmb": 1,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点 /api/status：price = 1、quota_per_unit = 500000，1 元 = 1 美元额度；界面按 custom_currency_exchange_rate = 10 显示成 credits，10 credits = $1。大额充值的赠送档位要看 /api/user/topup/info，需要登录，本次没有核实，所以不列档位。",
+  "rechargePlansVerified": false,
+  "priceCurrency": "USD",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "报价是美元/百万 token，和站内 billing_expr 的美元系数一致；界面把额度折算成 credits 显示（10 credits = $1），不影响这里的价格。分组倍率取自公开的 /api/pricing：default 0.75、deepseek 0.4、gpt 0.053 等，按站点的「官方价 × 分组倍率」口径折算。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

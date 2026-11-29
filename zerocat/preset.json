@@ -1,0 +1,18 @@
+{
+  "id": "zerocat",
+  "name": "ZeroCat",
+  "baseUrl": "https://zero.cat/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 1,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点 /api/status：quota_display_type = CNY、price = 1、usd_exchange_rate = 1，判定 ¥1 = 1 美元额度。公告指向 pass.zerocat.cc 的 USDT 充值入口与企业大额兑换码，收银台档位与赠送比例要登录，档位表留空。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，1 元 = 1 美元额度；报价 = 官方价 × 分组倍率（0.04–1.5）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

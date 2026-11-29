@@ -1,0 +1,18 @@
+{
+  "id": "coderelay",
+  "name": "CodeRelay",
+  "baseUrl": "https://coderelay.cn/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 1,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点 /api/status：quota_display_type = USD、price = 1、usd_exchange_rate = 1、custom_currency_exchange_rate = 1，判定 ¥1 = 1 美元额度。公告写「支持无理由退款 · 按量充值」并带 AFF 邀请返利，收银台档位与赠送比例要登录，档位表留空。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，1 元 = 1 美元额度；报价 = 官方价 × 分组倍率（0.06–1.5）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

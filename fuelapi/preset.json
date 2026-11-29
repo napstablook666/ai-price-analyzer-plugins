@@ -1,0 +1,17 @@
+{
+  "id": "fuelapi",
+  "name": "Fuel API",
+  "baseUrl": "https://fuelapi.top/",
+  "rechargeRmb": 1,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": false,
+  "rechargeRateNote": "站点 /api/status：price = 1、quota_per_unit = 500000、quota_display_type = USD、usd_exchange_rate = 1。按 New API 口径 price 是「1 美元额度的人民币价」，即 1 元 = 1 美元额度；只读了配置，没有真实付款，所以 rechargeRateVerified 为 false，也不列赠送档位。",
+  "priceCurrency": "USD",
+  "priceCurrencyVerified": false,
+  "priceCurrencyNote": "报价由 /api/pricing 的 model_ratio × 分组倍率折算成美元每百万 token（倍率 1 = $2/M），带 billing_expr 的模型以表达式为准；站内按 USD 显示额度，不影响这里的价格。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

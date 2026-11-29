@@ -1,0 +1,15 @@
+{
+  "id": "tokenflux",
+  "name": "TokenFlux",
+  "baseUrl": "https://tokenflux.cloud/pricing",
+  "rechargeRateVerified": false,
+  "rechargeRateNote": "TokenFlux 未公开充值折算，当前不参与已验证比价推荐。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

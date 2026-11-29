@@ -1,0 +1,17 @@
+{
+  "id": "yuedian",
+  "name": "跃点 API",
+  "baseUrl": "https://mxwq.net/",
+  "rechargeRmb": 1,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": false,
+  "rechargeRateNote": "站点 /api/status：price = 1、quota_per_unit = 500000、quota_display_type = USD、usd_exchange_rate = 7.3，按 New API 口径是 ¥1 = 1 美元额度，usd_exchange_rate 只用于把额度折成人民币显示。没有 bulk_topup_discounts、没有 pay_methods；充值端点匿名全部非 200，档位表读不到。只读配置没付款，rechargeRateVerified 为 false。",
+  "priceCurrency": "USD",
+  "priceCurrencyVerified": false,
+  "priceCurrencyNote": "报价 = billing_expr 求值结果 × 分组倍率（0.2–1），表达式口径是美元/百万；其余 2 个是 quota_type 1 的按张模型（gpt-image-2.5-flare 0.03 / gpt-image-2 0.05，各占两组共 4 行）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

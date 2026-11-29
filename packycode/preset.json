@@ -1,0 +1,18 @@
+{
+  "id": "packycode",
+  "name": "packycode",
+  "baseUrl": "https://packycode.com/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 7,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点 /api/status：price = 1、usd_exchange_rate = 7、custom_currency_exchange_rate = 7，判定 ¥7 = 1 美元额度。公告为空，收银台档位要登录，档位表留空。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，1 美元额度 = ¥7；报价 = 官方价 × 分组倍率（0.3–7）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

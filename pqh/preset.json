@@ -1,0 +1,18 @@
+{
+  "id": "pqh",
+  "name": "PQH 中转站",
+  "baseUrl": "https://pqh.ai/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 7.3,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点 /api/status：price = 7.3、usd_exchange_rate = 7.3、quota_display_type = USD、quota_per_unit = 500000，两个汇率字段同值，判定 1 美元额度 = ¥7.3。公告只写「充值优先联系 QQ：2037390570 / VX：NEXVIA003」走人工充值，收银台档位与赠送比例要登录才看得到，所以 rechargeAuto 锁手填，档位表留空。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，1 美元额度 = ¥7.3；报价 = 官方价 × 分组倍率（0.12–2.6）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}

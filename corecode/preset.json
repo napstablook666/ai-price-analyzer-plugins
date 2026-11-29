@@ -1,0 +1,18 @@
+{
+  "id": "corecode",
+  "name": "CoreCode",
+  "baseUrl": "https://corecode.live/pricing",
+  "rechargeAuto": false,
+  "rechargeRmb": 6.8,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": true,
+  "rechargeRateNote": "站点 /api/status：quota_display_type = USD、price = 1、usd_exchange_rate = 6.8、custom_currency_exchange_rate = 1。price = 1 与 usd_exchange_rate = 6.8 冲突，与 openlux / 4zapi 同形状（那两家 price=1 是美元口径、usd_exchange_rate 是人民币展示汇率），暂按 1 美元额度 ≈ ¥6.8 记，缺收银台这一证，未核赠送档位。",
+  "priceCurrency": "CREDITS",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "额度计价，暂按 1 美元额度 ≈ ¥6.8（站点自报汇率，收银台未核）。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}
