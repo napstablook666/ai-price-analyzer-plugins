@@ -1,5 +1,5 @@
 import { defineSitePlugin } from "@app/core/site-plugin-factory.js";
-import { DEFAULT_PRICING_ENDPOINT, requestPolicy } from "@app/core/provider-registry.js";
+import { DEFAULT_PRICING_ENDPOINT, cookieRefreshAuth, requestPolicy } from "@app/core/provider-registry.js";
 import { tokenfluxPriceMap } from "@app/core/price-maps/tokenflux.js";
 import preset from "./preset.json" with { type: "json" };
 
@@ -19,6 +19,15 @@ const PRICE_MAP = {
   ]
 };
 const IMAGE_GROUP = "生图模型";
+
+const cookieAuth = cookieRefreshAuth({
+  cookieName: "new_api_has_session",
+  refreshPath: "/api/user/auth/refresh",
+  accessTokenPath: "data.access_token",
+  expiresAtPath: "data.access_expires_at",
+  missingMessage: "未找到崇澈登录凭据，请先在当前 Chrome 配置文件登录后重试",
+  failureMessage: "崇澈登录态已失效，请在当前 Chrome 配置文件重新登录后重试"
+});
 
 
 function pricePerImage(expression) {
@@ -91,11 +100,12 @@ export const sitePlugin = {
     },
     endpoint: DEFAULT_PRICING_ENDPOINT,
     matchAnyPath: true,
-    rationale: "匿名 /api/pricing 返回 101 个模型、18 个倍率组；公开页面标价为美元，生图表达式按站点说明展开为每张图片计价。充值详情接口需要登录，1:1 未验证。"
+    rationale: "公开 /api/pricing 提供 101 个模型、18 个倍率组；生图表达式按站点说明展开为每张图片计价。充值接口需登录，使用 cookie 无窗口续期获取。"
   }),
   preserveRechargeRateVerification: true,
   request: requestPolicy(() => DEFAULT_PRICING_ENDPOINT, {
-    credentials: "omit",
+    credentials: "include",
+    cookieAuth,
     decodeResponse: normalizeImageBillingUnits
   })
 };
