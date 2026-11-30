@@ -1,0 +1,18 @@
+{
+  "id": "fun123",
+  "name": "fun123.ai",
+  "baseUrl": "https://fun123.ai",
+  "rechargeRmb": 1,
+  "rechargeCurrency": "CNY",
+  "rechargeCredits": 1,
+  "rechargeRateVerified": false,
+  "rechargeRateNote": "模型广场报 usd_to_cny_rate=1；FAQ 自述「账户余额统一以美元计，充值时页面会显示人民币支付金额和到账美元金额，以充值页显示为准」；充值档位接口需登录（401），未核验实际到账比例，不推断 1:1。",
+  "priceCurrency": "USD",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "广场按美元 / 百万 token 标价，实付 = 官方价 × 分组倍率（0.07–1）；长上下文档 ≤272K / >272K 两档；图片与视频模型按 token 计价。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}
