@@ -1,0 +1,22 @@
+{
+  "id": "chongcheapi",
+  "name": "崇澈 API",
+  "version": "0.1.0",
+  "host": "chongcheapi.com",
+  "hosts": [
+    "chongcheapi.com",
+    "www.chongcheapi.com"
+  ],
+  "mode": "direct",
+  "order": 90,
+  "paths": [
+    "/",
+    "/pricing",
+    "/dashboard",
+    "/console",
+    "/topup",
+    "/console/topup",
+    "/sign-in"
+  ],
+  "description": "匿名采集 101 个模型、18 个分组；文本 token/长上下文/峰谷与图片质量档按美元计价。充值详情需登录，1:1 未验证。"
+}

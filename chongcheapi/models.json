@@ -1,0 +1,24 @@
+{
+  "aliases": {
+    "gf-gpt-6.1-terra": "gpt-6-1-terra",
+    "gf-gpt-6.1-sol": "gpt-6-1-sol",
+    "gf-gpt-6.2-sol": "gpt-6-2-sol",
+    "gf-gpt-6-astra": "gpt-6-astra",
+    "gf-gpt-6-sol": "gpt-6-sol",
+    "gf-gpt-6-luna": "gpt-6-luna",
+    "nano-banana2-1k": "gemini-nano-banana-2-1",
+    "nano-banana2-2k": "gemini-nano-banana-2-1",
+    "nano-banana2-4k": "gemini-nano-banana-2-1",
+    "nano-banana-pro-1k": "gemini-3-pro-image",
+    "nano-banana-pro-2k": "gemini-3-pro-image",
+    "nano-banana-pro-4k": "gemini-3-pro-image",
+    "gpt-image-2.5-flare-1k": "gpt-image-2-5",
+    "gpt-image-2.5-flare-2k": "gpt-image-2-5",
+    "gpt-image-2.5-flare-4k": "gpt-image-2-5",
+    "gpt-image-2.5-sunburst-1k": "gpt-image-2-5",
+    "gpt-image-2.5-sunburst-2k": "gpt-image-2-5",
+    "gpt-image-2.5-sunburst-4k": "gpt-image-2-5",
+    "claude-haiku-4-5-20251001": "claude-4-5-haiku",
+    "claude-sonnet-4-5-20250929": "claude-4-5-sonnet"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "chongcheapi",
+  "name": "崇澈 API",
+  "baseUrl": "https://chongcheapi.com/",
+  "rechargeAuto": false,
+  "rechargeCurrency": "CNY",
+  "rechargeRmb": 1,
+  "rechargeCredits": 1,
+  "rechargeRateVerified": false,
+  "rechargeRateNote": "未验证，不推断 1:1。匿名 /api/status 返回 price=1、usd_exchange_rate=1、quota_per_unit=500000、quota_display_type=USD，但这些配置值不能证明实际充值档位、赠送比例或到账额度；/api/user/topup/info 未带用户身份时返回 401。充值档位与支付方案留空，自动充值比率探测关闭。",
+  "rechargePlans": [],
+  "rechargePlansVerified": false,
+  "rechargePaymentsVerified": false,
+  "priceCurrency": "USD",
+  "priceCurrencyVerified": true,
+  "priceCurrencyNote": "公开模型广场以美元标注文本每百万 token 及生图每张价格。billing_expr 求值后乘 group_ratio；保留长度档、峰谷档与图片质量/分辨率档。人民币折算仍取决于未验证的实际充值比例。",
+  "enabled": true,
+  "mode": "direct",
+  "auth": {
+    "type": "none"
+  }
+}
