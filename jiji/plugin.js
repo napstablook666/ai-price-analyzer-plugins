@@ -1,4 +1,4 @@
-import { localStoragePageAuth, normalizeHostname, normalizePath, requestPolicy, stationContext } from "@app/core/provider-registry.js";
+import { localStoragePageAuth, normalizeHostname, normalizePath, rechargeOfferAux, requestPolicy, stationContext } from "@app/core/provider-registry.js";
 
 const HOST = "jiji.cc";
 const MODEL_PAGE = "/custom/13235f4cd3f1e94e";
@@ -88,6 +88,7 @@ export const sitePlugin = {
     endpointCandidates: "provider",
     credentials: "omit",
     pageHeaders: ["Authorization"],
+    aux: [rechargeOfferAux({ endpoint: "/api/v1/payment/checkout-info", format: "sub2api", pageHeaders: ["Authorization"] })],
     // 站点把 auth_token 存在 localStorage，24 小时过期。过期后前端拿 refresh_token 换一对新的
     // （refresh_token 每次轮换），这里照同一套续期，登录过一次之后就不用再回来手动登。
     pageAuth: localStoragePageAuth("auth_token", "Authorization", "未找到 Jiji 登录凭据，请先在当前 Chrome 配置文件登录后重试", "Bearer", [401], {
